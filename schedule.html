@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a Coffee & Clarity session with San — in-person, virtual, or phone.">
+  <title>Book a Session — Ask San</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Calendly widget script -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="page-hero">
+  <div class="container">
+    <p class="section-label">Let's Begin</p>
+    <h1>Book Your <span class="script">Session</span></h1>
+    <p>Choose a time that works for you. All sessions are held with warmth, confidentiality, and full presence.</p>
+  </div>
+</div>
+
+<section class="schedule-section">
+  <div class="container">
+
+    <!-- QUICK REFERENCE CARDS -->
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-bottom:4rem;" class="fade-up">
+      <div style="border:1px solid var(--border);background:var(--cream);padding:2rem;text-align:center;">
+        <span style="font-size:2rem;display:block;margin-bottom:1rem;">☕</span>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--navy);font-weight:400;margin-bottom:0.5rem;">In-Person</h3>
+        <p style="font-size:0.85rem;color:var(--text-mid);margin-bottom:1rem;">Coffee shop session</p>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--navy);">$110</p>
+        <p style="font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-light);margin-top:0.3rem;">45–60 minutes</p>
+      </div>
+      <div style="border:2px solid var(--navy);background:var(--cream);padding:2rem;text-align:center;position:relative;">
+        <span style="position:absolute;top:-1px;left:50%;transform:translateX(-50%);background:var(--navy);color:var(--warm-white);font-size:0.65rem;letter-spacing:0.15em;text-transform:uppercase;padding:0.3rem 1rem;font-weight:700;">Popular</span>
+        <span style="font-size:2rem;display:block;margin-bottom:1rem;margin-top:0.5rem;">💻</span>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--navy);font-weight:400;margin-bottom:0.5rem;">Virtual</h3>
+        <p style="font-size:0.85rem;color:var(--text-mid);margin-bottom:1rem;">Video call from anywhere</p>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--navy);">$65</p>
+        <p style="font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-light);margin-top:0.3rem;">30 minutes</p>
+      </div>
+      <div style="border:1px solid var(--border);background:var(--cream);padding:2rem;text-align:center;">
+        <span style="font-size:2rem;display:block;margin-bottom:1rem;">📱</span>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--navy);font-weight:400;margin-bottom:0.5rem;">Phone</h3>
+        <p style="font-size:0.85rem;color:var(--text-mid);margin-bottom:1rem;">Simple phone call</p>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--navy);">$65</p>
+        <p style="font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-light);margin-top:0.3rem;">30 minutes</p>
+      </div>
+    </div>
+
+    <!-- CALENDLY EMBED -->
+    <div class="schedule-intro fade-up">
+      <p class="section-label">Schedule</p>
+      <h2 class="section-title">Find a <span class="script">time that works</span></h2>
+      <div class="gold-rule" style="margin:1.5rem auto;"></div>
+      <p style="font-size:0.95rem;color:var(--text-mid);">Select your session type below and pick a time that feels right. You'll receive a confirmation email with all the details.</p>
+    </div>
+
+    <!-- ★ IMPORTANT: Replace YOUR_CALENDLY_USERNAME with your actual Calendly username -->
+    <!-- e.g., https://calendly.com/intuitivesan -->
+    <div class="calendly-embed-container fade-up">
+      <div class="calendly-inline-widget"
+        data-url="https://calendly.com/https://calendly.com/intuitivesan?hide_landing_page_details=1&hide_gdpr_banner=1&background_color=F5EFE6&text_color=1B2A4A&primary_color=A0722A"
+        style="min-width:320px;height:700px;">
+      </div>
+    </div>
+
+    <!-- FALLBACK MESSAGE (shown if Calendly isn't set up yet) -->
+    <div id="calendly-fallback" style="display:none;text-align:center;padding:4rem 2rem;background:var(--cream);border:1px solid var(--border);margin-top:1px;">
+      <p style="font-family:'Great Vibes',cursive;font-size:2rem;color:var(--gold);margin-bottom:1.5rem;">Let's find a time that works ♡</p>
+      <p style="color:var(--text-mid);margin-bottom:2rem;">Reach out directly and I'll get back to you within 24 hours to schedule your session.</p>
+      <a href="mailto:intuitivesan@outlook.com" class="btn-primary">intuitivesan@outlook.com</a>
+    </div>
+
+    <p class="schedule-note fade-up">Gentle guidance. Honest conversation. A softer place to land. ♡</p>
+
+    <!-- WHAT TO EXPECT -->
+    <div style="margin-top:5rem;" class="fade-up">
+      <div style="text-align:center;margin-bottom:3rem;">
+        <p class="section-label">Before Your Session</p>
+        <h2 class="section-title">What to <span class="script">expect</span></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2px;background:var(--border);">
+        <div style="background:var(--cream);padding:2.5rem 2rem;text-align:center;">
+          <p style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;color:var(--gold-light);margin-bottom:1rem;">1</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--navy);font-weight:400;margin-bottom:0.6rem;">Book Your Time</h3>
+          <p style="font-size:0.88rem;color:var(--text-mid);line-height:1.8;">Choose your session type and a time slot that works for you using the scheduler above.</p>
+        </div>
+        <div style="background:var(--cream);padding:2.5rem 2rem;text-align:center;">
+          <p style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;color:var(--gold-light);margin-bottom:1rem;">2</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--navy);font-weight:400;margin-bottom:0.6rem;">Receive Confirmation</h3>
+          <p style="font-size:0.88rem;color:var(--text-mid);line-height:1.8;">You'll get an email confirmation with all the details — location, link, or phone number depending on your session type.</p>
+        </div>
+        <div style="background:var(--cream);padding:2.5rem 2rem;text-align:center;">
+          <p style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;color:var(--gold-light);margin-bottom:1rem;">3</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--navy);font-weight:400;margin-bottom:0.6rem;">Show Up as You Are</h3>
+          <p style="font-size:0.88rem;color:var(--text-mid);line-height:1.8;">There's no preparation needed. Just come as you are — honest, open, and ready to talk.</p>
+        </div>
+        <div style="background:var(--cream);padding:2.5rem 2rem;text-align:center;">
+          <p style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;color:var(--gold-light);margin-bottom:1rem;">4</p>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--navy);font-weight:400;margin-bottom:0.6rem;">Find Your Clarity</h3>
+          <p style="font-size:0.88rem;color:var(--text-mid);line-height:1.8;">Leave with insight, relief, and at least one thing you can carry forward into your week.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div style="margin-top:5rem;" class="fade-up">
+      <div style="text-align:center;margin-bottom:3rem;">
+        <p class="section-label">Questions</p>
+        <h2 class="section-title"><span class="script">Frequently asked</span></h2>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:1px;background:var(--border);">
+        <details style="background:var(--cream);padding:1.8rem 2rem;cursor:pointer;">
+          <summary style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--navy);font-weight:400;list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            Is this therapy?
+            <span style="color:var(--gold);font-size:1.3rem;">+</span>
+          </summary>
+          <p style="font-size:0.92rem;color:var(--text-mid);line-height:1.9;margin-top:1.2rem;">No. These are intuitive guidance and coaching sessions, not therapy or mental health treatment. If you are experiencing a mental health crisis, please seek support from a licensed professional.</p>
+        </details>
+        <details style="background:var(--cream);padding:1.8rem 2rem;cursor:pointer;">
+          <summary style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--navy);font-weight:400;list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            How do I pay?
+            <span style="color:var(--gold);font-size:1.3rem;">+</span>
+          </summary>
+          <p style="font-size:0.92rem;color:var(--text-mid);line-height:1.9;margin-top:1.2rem;">Payment details will be provided at the time of booking. Sessions are paid in advance to secure your time slot.</p>
+        </details>
+        <details style="background:var(--cream);padding:1.8rem 2rem;cursor:pointer;">
+          <summary style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--navy);font-weight:400;list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            What if I need to reschedule?
+            <span style="color:var(--gold);font-size:1.3rem;">+</span>
+          </summary>
+          <p style="font-size:0.92rem;color:var(--text-mid);line-height:1.9;margin-top:1.2rem;">Life happens. Please reach out at least 24 hours in advance and we'll find another time that works for you.</p>
+        </details>
+        <details style="background:var(--cream);padding:1.8rem 2rem;cursor:pointer;">
+          <summary style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--navy);font-weight:400;list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            Is everything confidential?
+            <span style="color:var(--gold);font-size:1.3rem;">+</span>
+          </summary>
+          <p style="font-size:0.92rem;color:var(--text-mid);line-height:1.9;margin-top:1.2rem;">Absolutely. Everything shared in our sessions is held with complete discretion. What happens in session, stays in session.</p>
+        </details>
+        <details style="background:var(--cream);padding:1.8rem 2rem;cursor:pointer;">
+          <summary style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--navy);font-weight:400;list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            Can I book multiple sessions?
+            <span style="color:var(--gold);font-size:1.3rem;">+</span>
+          </summary>
+          <p style="font-size:0.92rem;color:var(--text-mid);line-height:1.9;margin-top:1.2rem;">Yes! Many clients find that an ongoing relationship deepens the clarity and impact of each session. Simply book as many sessions as feels right for you.</p>
+        </details>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<!-- Calendly widget JS -->
+<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+
+<script>
+// If Calendly URL hasn't been set up, show fallback
+window.addEventListener('load', () => {
+  const widget = document.querySelector('.calendly-inline-widget');
+  const fallback = document.getElementById('calendly-fallback');
+  if (widget && widget.dataset.url.includes('YOUR_CALENDLY_USERNAME')) {
+    widget.style.display = 'none';
+    if (fallback) fallback.style.display = 'block';
+  }
+});
+</script>
+</body>
+</html>
